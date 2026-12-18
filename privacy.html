@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Политика конфиденциальности — MartaHelperBot</title>
+<meta name="description" content="Политика конфиденциальности MartaHelperBot: какие данные обрабатываются, как используется доступ к Gmail и Google API, хранение, защита и удаление данных.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='1' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#0b1020;--card:#151d3b;--text:#e8ecff;--muted:#9aa6cf;--line:rgba(255,255,255,.09);--acc:#6366f1;--acc2:#0ea5e9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:#8ab4ff}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+header{border-bottom:1px solid var(--line);background:rgba(11,16,32,.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:10}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--text);text-decoration:none}
+.logo{width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:grid;place-items:center;font-weight:800;color:#fff}
+.back{color:var(--muted);text-decoration:none;font-size:14.5px}
+.back:hover{color:#fff}
+main{padding:46px 0 60px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:0 0 10px;letter-spacing:-.3px}
+.updated{color:var(--muted);font-size:14px;margin:0 0 30px}
+.legal{background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:18px;padding:28px}
+.legal h2{font-size:19px;margin:26px 0 8px}
+.legal h2:first-child{margin-top:0}
+.legal p,.legal li{color:#c3ccee;font-size:15px}
+.legal ul{padding-left:20px;margin:8px 0}
+.note{background:rgba(52,211,153,.09);border:1px solid rgba(52,211,153,.25);border-radius:12px;padding:12px 16px;color:#c9f7e4;font-size:14.5px}
+code{background:rgba(255,255,255,.08);border-radius:5px;padding:1px 6px;font-size:13.5px}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted);text-decoration:none;margin-right:18px}
+footer a:hover{color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html"><span class="logo">M</span> MartaHelperBot</a>
+    <a class="back" href="index.html">← На главную</a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h1>Политика конфиденциальности</h1>
+    <p class="updated">Дата последнего обновления: 18 декабря 2026 г.</p>
+    <div class="legal">
+      <h2>1. Кто мы</h2>
+      <p>MartaHelperBot — персональный ИИ-ассистент в Telegram (бот <a href="https://t.me/MartaHelperBot" target="_blank" rel="noopener">@MartaHelperBot</a>). Бот работает по модели «один пользователь — свои данные»: каждый пользователь видит и получает доступ только к своим данным.</p>
+
+      <h2>2. Какие данные обрабатываются</h2>
+      <ul>
+        <li><strong>Данные Telegram:</strong> идентификатор пользователя, имя/username, текст сообщений и вложения, которые вы отправляете боту.</li>
+        <li><strong>Данные диалога и сервиса:</strong> история переписки с ботом, факты и настройки (персона, голосовые ответы), напоминания, созданные документы и сайты, сообщения «Входящих» при подключённом Telegram Business.</li>
+        <li><strong>Почта и календарь (при добровольном подключении):</strong> доступ к вашему ящику Gmail запрашивается только после вашего явного согласия на экране Google OAuth. Бот получает доступ к письмам (чтение/поиск) и отправке писем <em>только для вашего аккаунта</em> и только для выполнения ваших запросов.</li>
+      </ul>
+
+      <h2>3. Использование данных Gmail и Google API</h2>
+      <p>Приложение использует информацию, полученную из API Google (Gmail API), исключительно для выполнения запросов пользователя: поиск и чтение писем, подготовка и отправка ответов, черновиков и меток. Использование и передача этой информации подчиняется <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, включая требования Limited Use (ограниченного использования).</p>
+      <ul>
+        <li>Данные Gmail <strong>не продаются</strong> и <strong>не передаются третьим лицам</strong> для рекламы, аналитики или иных целей, не связанных с работой бота.</li>
+        <li>Данные Gmail <strong>не используются</strong> для обучения или улучшения моделей ИИ.</li>
+        <li>Содержимое писем не просматривается людьми; для обработки запроса отдельные фрагменты могут передаваться используемой языковой модели (DeepSeek) в объёме, минимально необходимом для ответа.</li>
+      </ul>
+      <p class="note">🔒 Доступ к Gmail можно в любой момент отозвать в настройках вашего Google-аккаунта (Безопасность → Сторонние приложения с доступом к аккаунту) или командой удаления данных в боте.</p>
+
+      <h2>4. Цели обработки</h2>
+      <ul>
+        <li>предоставление функций ассистента: ответы, поиск, напоминания, документы, архивы, голос, группы, Business-входящие;</li>
+        <li>сохранение контекста и персональных настроек для вашего удобства;</li>
+        <li>выполнение только тех действий с почтой и календарём, которые вы запросили.</li>
+      </ul>
+
+      <h2>5. Хранение и защита</h2>
+      <ul>
+        <li>Данные хранятся на сервере владельца бота в базе SQLite; токены и пароли внешних сервисов хранятся в зашифрованном виде и привязаны к вашему идентификатору.</li>
+        <li>Другие пользователи не имеют доступа к вашим данным; инструменты бота работают только с данными текущего пользователя.</li>
+        <li>Доступ к серверу имеют только владелец бота и технические средства его обслуживания.</li>
+      </ul>
+
+      <h2>6. Передача третьим лицам</h2>
+      <p>Данные не продаются и не передаются третьим лицам, кроме технических поставщиков, необходимых для работы функций по вашему запросу (языковая модель DeepSeek, сервисы поиска, распознавание речи Groq, озвучка edge-tts, API Google — при подключённой почте/календаре). Передача ограничена минимально необходимым объёмом.</p>
+
+      <h2>7. Удаление данных</h2>
+      <p>Команда <code>/delete</code> в боте удаляет ваши данные: профиль, историю диалогов, факты, напоминания, документы, загрузки, сайты, входящие Business и токены подключённых сервисов. Также вы можете запросить удаление данных через контакт, указанный ниже.</p>
+
+      <h2>8. Контакты</h2>
+      <p>По вопросам конфиденциальности: Telegram-бот <a href="https://t.me/MartaHelperBot" target="_blank" rel="noopener">@MartaHelperBot</a> (команда <code>/help</code>) или разработчик на <a href="https://github.com/Dimchik-marta" target="_blank" rel="noopener">github.com/Dimchik-marta</a>.</p>
+    </div>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <a href="index.html">Главная</a>
+    <a href="privacy.html">Политика конфиденциальности</a>
+    <a href="terms.html">Условия использования</a>
+  </div>
+</footer>
+</body>
+</html>
